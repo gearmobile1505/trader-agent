@@ -1,6 +1,6 @@
 {
-  "scan_time_et": "2026-12-11T00:30",
-  "scan_time_utc": "2026-12-11T05:30:06Z",
+  "scan_time_et": "2026-12-11T01:00",
+  "scan_time_utc": "2026-12-11T06:00:05Z",
   "universe_size": 18,
   "data_source": "TradeLocker API (GATESFX demo) - broker feed",
   "instrument_mapping": {
@@ -81,12 +81,12 @@
     "EURUSD": {
       "api_name": "EURUSD.R",
       "instrument_id": 13439,
-      "spread": 4e-05,
+      "spread": 3e-05,
       "30m": {
         "status": "ok",
-        "tier": "trending_down",
-        "direction": "down",
-        "last_close": 1.07759,
+        "tier": "no_clear_trend",
+        "direction": null,
+        "last_close": 1.07754,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -104,33 +104,29 @@
         ],
         "swing_lows": [
           {
-            "price": 1.0845,
-            "time_utc": "2026-12-10T08:30:00Z"
-          },
-          {
             "price": 1.07815,
             "time_utc": "2026-12-10T15:30:00Z"
           },
           {
             "price": 1.0753,
             "time_utc": "2026-12-10T20:30:00Z"
+          },
+          {
+            "price": 1.0765,
+            "time_utc": "2026-12-11T04:00:00Z"
           }
         ],
-        "trend_start_utc": "2026-12-10T13:30:00Z",
-        "candles_since_trend_start": 32,
-        "key_level": {
-          "side": "swing_high",
-          "price": 1.08064,
-          "time_utc": "2026-12-10T16:30:00Z"
-        },
-        "distance_pct": -0.282,
+        "trend_start_utc": null,
+        "candles_since_trend_start": null,
+        "key_level": null,
+        "distance_pct": null,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 1.07729,
+        "last_close": 1.07754,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -161,25 +157,25 @@
           }
         ],
         "trend_start_utc": "2026-12-10T06:00:00Z",
-        "candles_since_trend_start": 23,
+        "candles_since_trend_start": 24,
         "key_level": {
           "side": "swing_high",
           "price": 1.08791,
           "time_utc": "2026-12-10T13:00:00Z"
         },
-        "distance_pct": -0.976,
+        "distance_pct": -0.953,
         "candle_depth": 1054
       }
     },
     "GBPUSD": {
       "api_name": "GBPUSD.R",
       "instrument_id": 13443,
-      "spread": 3e-05,
+      "spread": 4e-05,
       "30m": {
         "status": "ok",
-        "tier": "no_clear_trend",
-        "direction": null,
-        "last_close": 1.29086,
+        "tier": "very_clear_down",
+        "direction": "down",
+        "last_close": 1.29094,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -197,29 +193,33 @@
         ],
         "swing_lows": [
           {
-            "price": 1.30068,
-            "time_utc": "2026-12-10T08:00:00Z"
-          },
-          {
             "price": 1.29312,
             "time_utc": "2026-12-10T15:30:00Z"
           },
           {
             "price": 1.29015,
             "time_utc": "2026-12-10T21:00:00Z"
+          },
+          {
+            "price": 1.2897,
+            "time_utc": "2026-12-11T04:00:00Z"
           }
         ],
-        "trend_start_utc": null,
-        "candles_since_trend_start": null,
-        "key_level": null,
-        "distance_pct": null,
+        "trend_start_utc": "2026-12-09T23:30:00Z",
+        "candles_since_trend_start": 61,
+        "key_level": {
+          "side": "swing_high",
+          "price": 1.29183,
+          "time_utc": "2026-12-11T01:30:00Z"
+        },
+        "distance_pct": -0.069,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 1.29044,
+        "last_close": 1.29094,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -250,13 +250,13 @@
           }
         ],
         "trend_start_utc": "2026-12-10T08:00:00Z",
-        "candles_since_trend_start": 21,
+        "candles_since_trend_start": 22,
         "key_level": {
           "side": "swing_high",
           "price": 1.29183,
           "time_utc": "2026-12-11T01:00:00Z"
         },
-        "distance_pct": -0.108,
+        "distance_pct": -0.069,
         "candle_depth": 1054
       }
     },
@@ -268,7 +268,7 @@
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 161.578,
+        "last_close": 161.569,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -305,21 +305,59 @@
         "candle_depth": 1055
       },
       "1h": {
-        "status": "data_unavailable",
-        "error": "Received response: '<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" l",
-        "tier": "data_unavailable",
-        "direction": null
+        "status": "ok",
+        "tier": "very_clear_up",
+        "direction": "up",
+        "last_close": 161.569,
+        "n_candles": 1054,
+        "swing_highs": [
+          {
+            "price": 161.225,
+            "time_utc": "2026-12-10T09:00:00Z"
+          },
+          {
+            "price": 161.722,
+            "time_utc": "2026-12-10T15:00:00Z"
+          },
+          {
+            "price": 161.741,
+            "time_utc": "2026-12-10T20:00:00Z"
+          }
+        ],
+        "swing_lows": [
+          {
+            "price": 160.881,
+            "time_utc": "2026-12-10T05:00:00Z"
+          },
+          {
+            "price": 160.984,
+            "time_utc": "2026-12-10T13:00:00Z"
+          },
+          {
+            "price": 161.269,
+            "time_utc": "2026-12-10T22:00:00Z"
+          }
+        ],
+        "trend_start_utc": "2026-12-08T22:00:00Z",
+        "candles_since_trend_start": 56,
+        "key_level": {
+          "side": "swing_low",
+          "price": 161.269,
+          "time_utc": "2026-12-10T22:00:00Z"
+        },
+        "distance_pct": 0.186,
+        "candle_depth": 1054
       }
     },
     "USDCHF": {
       "api_name": "USDCHF.R",
       "instrument_id": 13445,
-      "spread": 1e-05,
+      "spread": 4e-05,
       "30m": {
         "status": "ok",
         "tier": "very_clear_up",
         "direction": "up",
-        "last_close": 0.86438,
+        "last_close": 0.8642,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -350,20 +388,20 @@
           }
         ],
         "trend_start_utc": "2026-12-09T19:00:00Z",
-        "candles_since_trend_start": 69,
+        "candles_since_trend_start": 70,
         "key_level": {
           "side": "swing_low",
           "price": 0.8631,
           "time_utc": "2026-12-11T01:30:00Z"
         },
-        "distance_pct": 0.148,
+        "distance_pct": 0.127,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "trending_up",
         "direction": "up",
-        "last_close": 0.86468,
+        "last_close": 0.8642,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -394,25 +432,25 @@
           }
         ],
         "trend_start_utc": "2026-12-10T00:00:00Z",
-        "candles_since_trend_start": 29,
+        "candles_since_trend_start": 30,
         "key_level": {
           "side": "swing_low",
           "price": 0.86282,
           "time_utc": "2026-12-10T22:00:00Z"
         },
-        "distance_pct": 0.216,
+        "distance_pct": 0.16,
         "candle_depth": 1054
       }
     },
     "AUDUSD": {
       "api_name": "AUDUSD.R",
       "instrument_id": 13444,
-      "spread": 2e-05,
+      "spread": null,
       "30m": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 0.64884,
+        "last_close": 0.64895,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -443,20 +481,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T13:30:00Z",
-        "candles_since_trend_start": 32,
+        "candles_since_trend_start": 33,
         "key_level": {
           "side": "swing_high",
           "price": 0.65044,
           "time_utc": "2026-12-11T01:00:00Z"
         },
-        "distance_pct": -0.246,
+        "distance_pct": -0.229,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 0.6493,
+        "last_close": 0.64895,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -474,44 +512,40 @@
         ],
         "swing_lows": [
           {
-            "price": 0.65502,
-            "time_utc": "2026-12-09T19:00:00Z"
-          },
-          {
             "price": 0.65734,
             "time_utc": "2026-12-10T01:00:00Z"
           },
           {
             "price": 0.65654,
             "time_utc": "2026-12-10T08:00:00Z"
+          },
+          {
+            "price": 0.64834,
+            "time_utc": "2026-12-11T02:00:00Z"
           }
         ],
         "trend_start_utc": "2026-12-09T21:00:00Z",
-        "candles_since_trend_start": 32,
+        "candles_since_trend_start": 33,
         "key_level": {
           "side": "swing_high",
           "price": 0.66028,
           "time_utc": "2026-12-10T13:00:00Z"
         },
-        "distance_pct": -1.663,
+        "distance_pct": -1.716,
         "candle_depth": 1054
       }
     },
     "USDCAD": {
       "api_name": "USDCAD.R",
       "instrument_id": 13442,
-      "spread": 7e-05,
+      "spread": 6e-05,
       "30m": {
         "status": "ok",
         "tier": "very_clear_up",
         "direction": "up",
-        "last_close": 1.44042,
+        "last_close": 1.44074,
         "n_candles": 1055,
         "swing_highs": [
-          {
-            "price": 1.44022,
-            "time_utc": "2026-12-10T15:30:00Z"
-          },
           {
             "price": 1.44147,
             "time_utc": "2026-12-10T19:30:00Z"
@@ -519,6 +553,10 @@
           {
             "price": 1.44093,
             "time_utc": "2026-12-10T23:30:00Z"
+          },
+          {
+            "price": 1.44124,
+            "time_utc": "2026-12-11T04:00:00Z"
           }
         ],
         "swing_lows": [
@@ -536,20 +574,20 @@
           }
         ],
         "trend_start_utc": "2026-12-09T23:30:00Z",
-        "candles_since_trend_start": 60,
+        "candles_since_trend_start": 61,
         "key_level": {
           "side": "swing_low",
           "price": 1.43928,
           "time_utc": "2026-12-11T01:30:00Z"
         },
-        "distance_pct": 0.079,
+        "distance_pct": 0.101,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "trending_up",
         "direction": "up",
-        "last_close": 1.4406,
+        "last_close": 1.44074,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -580,25 +618,25 @@
           }
         ],
         "trend_start_utc": "2026-12-10T13:00:00Z",
-        "candles_since_trend_start": 16,
+        "candles_since_trend_start": 17,
         "key_level": {
           "side": "swing_low",
           "price": 1.43895,
           "time_utc": "2026-12-10T22:00:00Z"
         },
-        "distance_pct": 0.115,
+        "distance_pct": 0.124,
         "candle_depth": 1054
       }
     },
     "NZDUSD": {
       "api_name": "NZDUSD.R",
       "instrument_id": 13441,
-      "spread": 2e-05,
+      "spread": 3e-05,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 0.53545,
+        "last_close": 0.53549,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -638,7 +676,7 @@
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 0.53528,
+        "last_close": 0.53549,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -669,25 +707,25 @@
           }
         ],
         "trend_start_utc": "2026-12-10T08:00:00Z",
-        "candles_since_trend_start": 21,
+        "candles_since_trend_start": 22,
         "key_level": {
           "side": "swing_high",
           "price": 0.53579,
           "time_utc": "2026-12-11T00:00:00Z"
         },
-        "distance_pct": -0.095,
+        "distance_pct": -0.056,
         "candle_depth": 1054
       }
     },
     "GBPJPY.R": {
       "api_name": "GBPJPY.R",
       "instrument_id": 13452,
-      "spread": 0.007,
+      "spread": 0.006,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 208.578,
+        "last_close": 208.577,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -727,13 +765,9 @@
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 208.602,
+        "last_close": 208.577,
         "n_candles": 1054,
         "swing_highs": [
-          {
-            "price": 210.589,
-            "time_utc": "2026-12-09T14:00:00Z"
-          },
           {
             "price": 210.125,
             "time_utc": "2026-12-10T10:00:00Z"
@@ -741,6 +775,10 @@
           {
             "price": 208.956,
             "time_utc": "2026-12-10T22:00:00Z"
+          },
+          {
+            "price": 208.754,
+            "time_utc": "2026-12-11T02:00:00Z"
           }
         ],
         "swing_lows": [
@@ -758,25 +796,25 @@
           }
         ],
         "trend_start_utc": "2026-12-10T08:00:00Z",
-        "candles_since_trend_start": 21,
+        "candles_since_trend_start": 22,
         "key_level": {
           "side": "swing_high",
-          "price": 208.956,
-          "time_utc": "2026-12-10T22:00:00Z"
+          "price": 208.754,
+          "time_utc": "2026-12-11T02:00:00Z"
         },
-        "distance_pct": -0.169,
+        "distance_pct": -0.085,
         "candle_depth": 1054
       }
     },
     "EURJPY": {
       "api_name": "EURJPY.R",
       "instrument_id": 13460,
-      "spread": 0.006,
+      "spread": 0.003,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 174.116,
+        "last_close": 174.096,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -816,13 +854,9 @@
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 174.146,
+        "last_close": 174.096,
         "n_candles": 1054,
         "swing_highs": [
-          {
-            "price": 175.526,
-            "time_utc": "2026-12-09T23:00:00Z"
-          },
           {
             "price": 175.361,
             "time_utc": "2026-12-10T04:00:00Z"
@@ -830,6 +864,10 @@
           {
             "price": 175.274,
             "time_utc": "2026-12-10T11:00:00Z"
+          },
+          {
+            "price": 174.216,
+            "time_utc": "2026-12-11T02:00:00Z"
           }
         ],
         "swing_lows": [
@@ -846,14 +884,14 @@
             "time_utc": "2026-12-10T22:00:00Z"
           }
         ],
-        "trend_start_utc": "2026-12-10T04:00:00Z",
-        "candles_since_trend_start": 25,
+        "trend_start_utc": "2026-12-10T08:00:00Z",
+        "candles_since_trend_start": 22,
         "key_level": {
           "side": "swing_high",
-          "price": 175.274,
-          "time_utc": "2026-12-10T11:00:00Z"
+          "price": 174.216,
+          "time_utc": "2026-12-11T02:00:00Z"
         },
-        "distance_pct": -0.644,
+        "distance_pct": -0.069,
         "candle_depth": 1054
       }
     },
@@ -865,7 +903,7 @@
         "status": "ok",
         "tier": "trending_up",
         "direction": "up",
-        "last_close": 0.83477,
+        "last_close": 0.83467,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -896,20 +934,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T18:00:00Z",
-        "candles_since_trend_start": 23,
+        "candles_since_trend_start": 24,
         "key_level": {
           "side": "swing_low",
           "price": 0.83446,
           "time_utc": "2026-12-11T03:30:00Z"
         },
-        "distance_pct": 0.037,
+        "distance_pct": 0.025,
         "candle_depth": 1055
       },
       "1h": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 0.8348,
+        "last_close": 0.83467,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -949,12 +987,12 @@
     "AUDJPY": {
       "api_name": "AUDJPY.R",
       "instrument_id": 13465,
-      "spread": 0.007,
+      "spread": 0.006,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 104.84,
+        "last_close": 104.851,
         "n_candles": 1055,
         "swing_highs": [
           {
@@ -994,7 +1032,7 @@
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 104.96,
+        "last_close": 104.851,
         "n_candles": 1054,
         "swing_highs": [
           {
@@ -1025,25 +1063,25 @@
           }
         ],
         "trend_start_utc": "2026-12-09T15:00:00Z",
-        "candles_since_trend_start": 38,
+        "candles_since_trend_start": 39,
         "key_level": {
           "side": "swing_high",
           "price": 106.315,
           "time_utc": "2026-12-10T13:00:00Z"
         },
-        "distance_pct": -1.275,
+        "distance_pct": -1.377,
         "candle_depth": 1054
       }
     },
     "XAUUSD.R": {
       "api_name": "XAUUSD.R",
       "instrument_id": 13676,
-      "spread": -0.1,
+      "spread": -0.08,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 3654.82,
+        "last_close": 3653.55,
         "n_candles": 1025,
         "swing_highs": [
           {
@@ -1061,16 +1099,16 @@
         ],
         "swing_lows": [
           {
-            "price": 3754.3,
-            "time_utc": "2026-12-10T01:30:00Z"
-          },
-          {
             "price": 3756.14,
             "time_utc": "2026-12-10T08:00:00Z"
           },
           {
             "price": 3654.55,
             "time_utc": "2026-12-11T00:00:00Z"
+          },
+          {
+            "price": 3641.53,
+            "time_utc": "2026-12-11T04:00:00Z"
           }
         ],
         "trend_start_utc": null,
@@ -1083,7 +1121,7 @@
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 3652.0,
+        "last_close": 3653.55,
         "n_candles": 1051,
         "swing_highs": [
           {
@@ -1123,12 +1161,12 @@
     "XPDUSD.R": {
       "api_name": "XPDUSD.R",
       "instrument_id": 13674,
-      "spread": 1.89,
+      "spread": 2.63,
       "30m": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 889.7,
+        "last_close": 890.89,
         "n_candles": 1022,
         "swing_highs": [
           {
@@ -1159,20 +1197,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T13:30:00Z",
-        "candles_since_trend_start": 31,
+        "candles_since_trend_start": 32,
         "key_level": {
           "side": "swing_high",
           "price": 908.83,
           "time_utc": "2026-12-10T23:00:00Z"
         },
-        "distance_pct": -2.105,
+        "distance_pct": -1.974,
         "candle_depth": 1022
       },
       "1h": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 887.39,
+        "last_close": 890.89,
         "n_candles": 1044,
         "swing_highs": [
           {
@@ -1212,12 +1250,12 @@
     "XAGUSD.R": {
       "api_name": "XAGUSD.R",
       "instrument_id": 13673,
-      "spread": 0.045,
+      "spread": 0.035,
       "30m": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 42.796,
+        "last_close": 42.733,
         "n_candles": 1022,
         "swing_highs": [
           {
@@ -1248,20 +1286,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T13:30:00Z",
-        "candles_since_trend_start": 31,
+        "candles_since_trend_start": 32,
         "key_level": {
           "side": "swing_high",
           "price": 43.292,
           "time_utc": "2026-12-11T01:00:00Z"
         },
-        "distance_pct": -1.146,
+        "distance_pct": -1.291,
         "candle_depth": 1022
       },
       "1h": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 42.693,
+        "last_close": 42.733,
         "n_candles": 1043,
         "swing_highs": [
           {
@@ -1301,12 +1339,12 @@
     "US30.R": {
       "api_name": "US30.R",
       "instrument_id": 13638,
-      "spread": 1.1,
+      "spread": 2.1,
       "30m": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 49029.78,
+        "last_close": 49017.45,
         "n_candles": 1017,
         "swing_highs": [
           {
@@ -1337,20 +1375,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T21:30:00Z",
-        "candles_since_trend_start": 15,
+        "candles_since_trend_start": 16,
         "key_level": {
           "side": "swing_high",
           "price": 49109.95,
           "time_utc": "2026-12-11T03:30:00Z"
         },
-        "distance_pct": -0.163,
+        "distance_pct": -0.188,
         "candle_depth": 1017
       },
       "1h": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 49030.6,
+        "last_close": 49017.45,
         "n_candles": 1041,
         "swing_highs": [
           {
@@ -1390,12 +1428,12 @@
     "NAS100.R": {
       "api_name": "NAS100.R",
       "instrument_id": 13645,
-      "spread": 1.98,
+      "spread": 0.69,
       "30m": {
         "status": "ok",
         "tier": "very_clear_down",
         "direction": "down",
-        "last_close": 25781.8,
+        "last_close": 25777.2,
         "n_candles": 1016,
         "swing_highs": [
           {
@@ -1426,20 +1464,20 @@
           }
         ],
         "trend_start_utc": "2026-12-09T09:00:00Z",
-        "candles_since_trend_start": 87,
+        "candles_since_trend_start": 88,
         "key_level": {
           "side": "swing_high",
           "price": 25888.3,
           "time_utc": "2026-12-11T03:30:00Z"
         },
-        "distance_pct": -0.411,
+        "distance_pct": -0.429,
         "candle_depth": 1016
       },
       "1h": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 25786.16,
+        "last_close": 25777.2,
         "n_candles": 1042,
         "swing_highs": [
           {
@@ -1470,25 +1508,25 @@
           }
         ],
         "trend_start_utc": "2026-12-09T23:00:00Z",
-        "candles_since_trend_start": 30,
+        "candles_since_trend_start": 31,
         "key_level": {
           "side": "swing_high",
           "price": 26996.1,
           "time_utc": "2026-12-10T14:00:00Z"
         },
-        "distance_pct": -4.482,
+        "distance_pct": -4.515,
         "candle_depth": 1042
       }
     },
     "SPX500.R": {
       "api_name": "SPX500.R",
       "instrument_id": 13644,
-      "spread": 0.72,
+      "spread": 0.76,
       "30m": {
         "status": "ok",
         "tier": "trending_down",
         "direction": "down",
-        "last_close": 7018.53,
+        "last_close": 7017.53,
         "n_candles": 1017,
         "swing_highs": [
           {
@@ -1519,20 +1557,20 @@
           }
         ],
         "trend_start_utc": "2026-12-10T08:30:00Z",
-        "candles_since_trend_start": 41,
+        "candles_since_trend_start": 42,
         "key_level": {
           "side": "swing_high",
           "price": 7035.47,
           "time_utc": "2026-12-11T03:30:00Z"
         },
-        "distance_pct": -0.241,
+        "distance_pct": -0.255,
         "candle_depth": 1017
       },
       "1h": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 7019.55,
+        "last_close": 7017.53,
         "n_candles": 1042,
         "swing_highs": [
           {
@@ -1572,12 +1610,12 @@
     "UKOIL.R": {
       "api_name": "UKOIL.R",
       "instrument_id": 13119,
-      "spread": 0.029,
+      "spread": 0.042,
       "30m": {
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 86.663,
+        "last_close": 86.17,
         "n_candles": 968,
         "swing_highs": [
           {
@@ -1617,7 +1655,7 @@
         "status": "ok",
         "tier": "no_clear_trend",
         "direction": null,
-        "last_close": 86.906,
+        "last_close": 86.17,
         "n_candles": 996,
         "swing_highs": [
           {
